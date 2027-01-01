@@ -19,31 +19,34 @@
   <meta property="og:locale" content="es_ES">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2315202b' rx='8'/%3E%3Cpath d='M32 2L38 19L53 11L45 26L62 32L45 38L53 53L38 45L32 62L26 45L11 53L19 38L2 32L19 26L11 11L26 19Z' fill='%23f1c879'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%23772a4f'/%3E%3C/svg%3E">
-   <script type="module" crossorigin src="./assets/index-DnrYzh-U.js"></script>
-   <link rel="stylesheet" crossorigin href="./assets/index-BIdkTG8-.css">
+   <script type="module" crossorigin src="./assets/index-BpLnUnfo.js"></script>
+   <link rel="modulepreload" crossorigin href="./assets/taberna-D9O0VwsF.js">
+   <link rel="modulepreload" crossorigin href="./assets/model-DrsvKcgZ.js">
+   <link rel="stylesheet" crossorigin href="./assets/index-D46fwpmL.css">
  </head>
  <body>
   <main id="game">
    <div id="sea"><canvas id="surface"></canvas><canvas id="roads"></canvas><div id="harbors"></div></div>
    <div id="controls">
     <header id="hud"></header><aside id="objective"></aside><div id="wind"></div>
-    <aside id="port"></aside><nav id="dock" aria-label="Acciones"></nav><div id="map-tools"></div>
-    <div id="timebar"></div><div id="mapextra"></div><span id="save-error" hidden>Guardado local no disponible</span>
+    <aside id="port"></aside><nav id="dock" aria-label="Acciones" data-t-label="page.actions"></nav><div id="map-tools"></div>
+    <div id="timebar"></div><div id="mapextra"></div><span id="save-error" data-t="page.saveError" hidden>Guardado local no disponible</span>
    </div>
    <section id="combat" hidden></section>
+   <section id="city" aria-label="Ciudad" data-t-label="page.city" hidden></section>
    <div id="scrim" hidden><div id="panel" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1"></div></div>
    <div id="feedback" aria-live="polite"></div><div id="tip" role="tooltip" hidden></div>
    <div id="arrow" aria-hidden="true" hidden><svg viewBox="0 0 48 56"><path d="M17 3h14v24h13L24 53 4 27h13z"/></svg></div>
-   <div id="splash"><img src="./portada.webp" srcset="./portada.webp 1280w, ./portada-grande.webp 1672w" sizes="100vw" width="1280" height="720" alt="Fenician" fetchpriority="high"><p><i></i>Desplegando la carta náutica…</p></div>
+   <div id="splash"><img src="./portada.webp" srcset="./portada.webp 1280w, ./portada-grande.webp 1672w" sizes="100vw" width="1280" height="720" alt="Fenician" fetchpriority="high"><p><i></i><span data-t="page.loading">Desplegando la carta náutica…</span></p></div>
   </main>
   <dialog id="tab-lock" class="frame" aria-labelledby="tab-title">
-   <h2 id="tab-title">La partida ha cambiado</h2>
-   <p>Otra pestaña ha modificado el guardado. El juego queda en pausa aquí para proteger el progreso más reciente.</p>
-   <p>Si quieres conservar esta versión, expórtala antes de recargar.</p>
+   <h2 id="tab-title" data-t="tab.title">La partida ha cambiado</h2>
+   <p data-t="tab.paused">Otra pestaña ha modificado el guardado. El juego queda en pausa aquí para proteger el progreso más reciente.</p>
+   <p data-t="tab.advice">Si quieres conservar esta versión, expórtala antes de recargar.</p>
    <small data-summary></small>
    <div class="actions">
-    <button class="btn secondary" id="tab-export">Exportar esta partida</button>
-    <button class="btn primary" id="tab-reload">Recargar</button>
+    <button class="btn secondary" id="tab-export" data-t="tab.export">Exportar esta partida</button>
+    <button class="btn primary" id="tab-reload" data-t="tab.reload">Recargar</button>
    </div>
   </dialog>
  </body>
